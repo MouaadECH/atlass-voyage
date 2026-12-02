@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez l'équipe derrière Atlass Voyage.">
+  <title>Présentation de l'équipe | Atlass Voyage</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #176b87;
+      --teal: #2a9d8f;
+      --cream: #f5f8f7;
+      --ink: #243b53;
+      --muted: #627d98;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    header {
+      color: white;
+      background: linear-gradient(120deg, rgba(16,42,67,.96), rgba(23,107,135,.88)),
+                  url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85') center/cover;
+      padding: 26px 7% 86px;
+    }
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: white; text-decoration: none; font-size: 1.25rem; font-weight: 800; letter-spacing: .5px; }
+    nav a:last-child { color: white; text-decoration: none; border: 1px solid #ffffff88; padding: 9px 16px; border-radius: 24px; }
+    .hero { max-width: 760px; margin: 76px auto 0; text-align: center; }
+    .eyebrow { color: #a8e6dc; text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: bold; }
+    h1 { margin: 12px 0; font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.08; }
+    .hero p { color: #e3edf2; font-size: 1.08rem; max-width: 620px; margin: 18px auto 0; }
+    main { width: min(1120px, 88%); margin: -38px auto 70px; }
+    .intro { background: white; padding: 30px; border-radius: 18px; box-shadow: 0 12px 35px #102a4312; text-align: center; }
+    .intro h2 { color: var(--navy); margin: 0 0 8px; }
+    .intro p { max-width: 760px; margin: auto; color: var(--muted); }
+    .section-heading { text-align: center; margin: 58px 0 28px; }
+    .section-heading h2 { color: var(--navy); font-size: 2rem; margin: 0 0 8px; }
+    .section-heading p { color: var(--muted); margin: 0; }
+    .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; }
+    .member { background: white; border-radius: 18px; overflow: hidden; text-align: center; box-shadow: 0 8px 25px #102a4310; transition: transform .2s, box-shadow .2s; }
+    .member:hover { transform: translateY(-6px); box-shadow: 0 14px 32px #102a431b; }
+    .photo { width: 100%; height: 235px; object-fit: cover; background: #dce8e8; display: block; }
+    .member-content { padding: 20px 18px 24px; }
+    .member h3 { color: var(--navy); margin: 0 0 4px; font-size: 1.2rem; }
+    .role { color: var(--teal); font-weight: 700; font-size: .9rem; }
+    .member p { color: var(--muted); font-size: .92rem; margin: 12px 0 0; }
+    .values { margin-top: 58px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    .value { background: #e7f2f0; padding: 20px; border-radius: 14px; text-align: center; }
+    .value strong { display: block; color: var(--navy); margin-bottom: 5px; }
+    .value span { color: var(--muted); font-size: .9rem; }
+    footer { text-align: center; background: var(--navy); color: #d7e4ec; padding: 25px 16px; font-size: .9rem; }
+    footer strong { color: white; }
+    @media (max-width: 600px) { header { padding: 20px 6% 75px; } .hero { margin-top: 58px; } main { width: 92%; } .intro { padding: 23px 18px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Navigation principale">
+      <a class="brand" href="#accueil">✈ ATLASS VOYAGE</a>
+      <a href="#equipe">Notre équipe</a>
+    </nav>
+    <div class="hero" id="accueil">
+      <span class="eyebrow">Derrière chaque voyage, une équipe</span>
+      <h1>Présentation de notre équipe</h1>
+      <p>Nous sommes une équipe passionnée par le voyage, la découverte et la création d'expériences inoubliables.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Qui sommes-nous ?</h2>
+      <p>Chez <strong>Atlass Voyage</strong>, nous travaillons ensemble pour vous accompagner dans la découverte de nouvelles destinations. Notre objectif est de proposer une expérience simple, agréable et adaptée à chaque voyageur.</p>
+    </section>
+
+    <section id="equipe">
+      <div class="section-heading">
+        <h2>Rencontrez notre équipe</h2>
+        <p>Des compétences complémentaires, une même passion.</p>
+      </div>
+
+      <div class="team">
+        <!-- Remplacez les noms, rôles, descriptions et photos par ceux de votre équipe. -->
+        <article class="member">
+          <img class="photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Portrait du responsable de projet">
+          <div class="member-content">
+            <h3>Nom du membre 1</h3>
+            <div class="role">Chef de projet</div>
+            <p>Coordonne le travail de l'équipe et veille au bon déroulement du projet.</p>
+          </div>
+        </article>
+        <article class="member">
+          <img class="photo" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85" alt="Portrait de la membre 2">
+          <div class="member-content">
+            <h3>Nom du membre 2</h3>
+            <div class="role">Développeur / Développeuse</div>
+            <p>Participe à la création et à l'amélioration des fonctionnalités du site.</p>
+          </div>
+        </article>
+        <article class="member">
+          <img class="photo" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85" alt="Portrait du membre 3">
+          <div class="member-content">
+            <h3>Nom du membre 3</h3>
+            <div class="role">Designer UI/UX</div>
+            <p>Imagine une interface claire, moderne et facile à utiliser.</p>
+          </div>
+        </article>
+        <article class="member">
+          <img class="photo" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=85" alt="Portrait de la membre 4">
+          <div class="member-content">
+            <h3>Nom du membre 4</h3>
+            <div class="role">Communication</div>
+            <p>Prépare les contenus et valorise les services proposés par l'équipe.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="values" aria-label="Nos valeurs">
+      <div class="value"><strong>🤝 Collaboration</strong><span>Avancer ensemble vers un objectif commun.</span></div>
+      <div class="value"><strong>💡 Créativité</strong><span>Imaginer des solutions utiles et originales.</span></div>
+      <div class="value"><strong>🌍 Passion du voyage</strong><span>Partager le goût de la découverte.</span></div>
+    </section>
+  </main>
+
+  <footer>© 2026 <strong>Atlass Voyage</strong> — Tous droits réservés.</footer>
+</body>
+</html>
